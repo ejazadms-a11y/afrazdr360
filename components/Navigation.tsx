@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 import { X, Menu } from "lucide-react";
 import { luxuryEase } from "@/lib/animations";
@@ -46,11 +47,15 @@ export default function Navigation() {
       >
         <div className="max-w-7xl mx-auto px-6 lg:px-12 h-20 flex items-center justify-between">
           {/* Logo */}
-          <a
-            href="#"
-            className="font-cormorant italic text-[22px] text-text-primary tracking-wide"
-          >
-            Dr. Afraz
+          <a href="#" className="flex items-center">
+            <Image
+              src="/logo-signature.png"
+              alt="Dr. Afraz Adam"
+              width={160}
+              height={48}
+              className="object-contain h-10 w-auto"
+              priority
+            />
           </a>
 
           {/* Desktop nav links */}

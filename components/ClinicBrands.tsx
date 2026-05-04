@@ -17,7 +17,7 @@ const clinics = [
     name: "drips.nz",
     specialty: "IV Drip Therapy",
     url: "https://drips.nz",
-    logo: "https://drips.nz/wp-content/uploads/logo.png",
+    logo: "/logo-drips.png",
   },
   {
     name: "CannaPlus",
@@ -29,7 +29,7 @@ const clinics = [
     name: "MR Healthcare",
     specialty: "Men's Health",
     url: "https://mrhealthcare.co.nz",
-    logo: "https://mrhealthcare.co.nz/wp-content/uploads/logo.png",
+    logo: "/logo-mr.png",
   },
 ];
 
